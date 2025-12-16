@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Food Blog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-logo">FoodBlog</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Our Food Blog</h2>
+            <p>Discover delicious recipes and cooking inspiration</p>
+            <a href="recipes.html" class="btn">View Recipes</a>
+        </div>
+    </section>
+
+    <section class="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Recipes</h2>
+            <div class="recipe-grid">
+                <div class="recipe-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT91zxlbIf-8igIAPEiGM__tq7cpFa7He1rNQ&s" alt="Fresh Salad">
+                    <h3>Fresh Garden Salad</h3>
+                    <p>Crispy vegetables with homemade dressing</p>
+                </div>
+                <div class="recipe-card">
+                    <img src="https://images.pexels.com/photos/4551832/pexels-photo-4551832.jpeg?cs=srgb&dl=pexels-roman-odintsov-4551832.jpg&fm=jpg" alt="Pasta Dish">
+                    <h3>Italian Pasta</h3>
+                    <p>Classic pasta with tomato and basil sauce</p>
+                </div>
+                <div class="recipe-card">
+                    <img src="https://images.pexels.com/photos/4551832/pexels-photo-4551832.jpeg?cs=srgb&dl=pexels-roman-odintsov-4551832.jpg&fm=jpg" alt="Pasta Dish">
+                    <h3>Homemade Ravioli</h3>
+                    <p>Delicious filled pasta with fresh ingredients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="newsletter">
+        <div class="container">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get new recipes delivered to your inbox</p>
+            <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <p>&copy; 2025 Food Blog. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
